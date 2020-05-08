@@ -60,16 +60,20 @@ The information collected is the plugin version, server version, OS, plugin list
 ### 🔨 antivpn
 
 ### 🔨 antirush
+📝 Request by Sharlotte#0018
 
 ### 🔨 antirushtime
+📝 Request by Sharlotte#0018
 
 ### 🔨 alert-action
+📝 Request by [Remint32](https://github.com/Remint32) [#30](https://github.com/Kieaer/Essentials/issues/30)
 
 ### 🔨 realname
 
 ### 🔨 strict-name
 
 ### 🔨 scanresource
+📝 Request by Sharlotte#0018
 
 ### 🧰 explimit
 
@@ -78,20 +82,26 @@ The information collected is the plugin version, server version, OS, plugin list
 ### 🧰 exponent
 
 ### 🧰 levelupalarm
+📝 Request by Sharlotte#0018
 
 ### 🧰 alarm-minimal-level
+📝 Request by Sharlotte#0018
 
 ### 🧰 vote
 
 ### 🧰 savetime
+✔️ This feature was taken from AutoRollback of 삼종.
 
 ### 🧰 rollback
+✔️ This feature was taken from AutoRollback of 삼종.
 
 ### 🧰 slotnumber
+✔️ This feature was taken from AutoRollback of 삼종.
 
 ### 🧰 border
 
 ### 🧰 spawnlimit
+📝 Request by [ZacBytes](https://github.com/ZacBytes) [#23](https://github.com/Kieaer/Essentials/issues/23)
 
 ### 🧰 eventport
 
