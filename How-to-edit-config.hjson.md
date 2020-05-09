@@ -1,4 +1,5 @@
-The plugin already has a description, but you can check it in more detail here.
+The plugin already has a description, but you can check it in more detail here.<br>
+Plugin config file path: ``config/mods/Essentials/config.hjson``
 
 ⚙️ : Plugin main config<br>
 🌏 : Plugin network config<br>
