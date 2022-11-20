@@ -1,217 +1,164 @@
 The plugin already has a description, but you can check it in more detail here.<br>
-Plugin config file path: ``config/mods/Essentials/config.hjson``
+Plugin config file path: ``config/mods/Essentials/config.txt``
 
-⚙️ : Plugin main config<br>
-🌏 : Plugin network config<br>
-🔨 : Anti-grief config<br>
-🧰 : Plugin features config<br>
-🔐 : Plugin authorize system config
+⚙️
 
-## ⚙️ version
-Plugin config version.<br>
-This value is used when the plugin is updated, so changing it other than debug is not recommended.
+# ⚙️ Plugin
+## update
+Default: true<br>
+Check for plugin updates every time you start the server.<br>
+However, it does not download automatically.
+## report
+Default: true<br>
+In case of an error, it sends error information to the developer's server.<br>
+However, the current developer's server does not have an error reporting server, so the feature does not work.
+## authType
+Default: None<br>
+Avaliable: none, password, discord<br>
+If set to ``None``, users will be able to play without further authentication.<br>
+If set to ``Password``, users must register for an account using the ``/reg`` command to play.<br>
+If set to ``Discord``, users must authenticate with Discord to play on the server.<br><br>
 
-## ⚙️ language
-Plugin main language.<br>
-Currently, the languages available in the plugin are English(en-US), Korean(ko-KR), Chinese(zh-CN), and Russian(ru-RU).<br>
-ex) ``language: en-US`` or ``language: ko-KR``
+It is rare to use anything higher than the normal Password level.<br>
+However, in the event of a high modified client threat or if the UUID and IP values given by the client are no longer reliable, both UUID and IP values are ignored and the user is identified only with the password-protected account.<br>
+Discord is more secure than Password.<br>
+The server barrier to entry can be very high, so be careful.
 
-## ⚙️ logging
-Records all events detected by the plugin to a file.<br>
-The path of the file is ``config/mods/Essentials/logs``.
+# Features
+## afk
+Default: false<br>
+If the player doesn't do anything for a certain amount of time, they are automatically kicked.
 
-## ⚙️ update
-This plugin can automatically update when a newer version of the full release build is available.<br>
-If this value is set to ``true``, the server checks for updates every time the server starts and updates them automatically.
+## afkTime
+Default: 300 (5 minute)<br>
+Set how many seconds to kick. The unit is 1 second.
 
-## ⚙️ debug
-Print errors immediately without saving them to a file. Debug only.
+## border
+Default: false<br>
+When out of the world, the unit is destroyed.<br>
+On PvP servers, you can prevent units from attacking by diverting them out of the world.
 
-## ⚙️ debugcode
-Debug code to run specific code. Debug only.
+## chatFormat
+Default: %1[orange] >[white] %2<br>
+Change chat default format.<br>
+%1 is player name, %2 is message.
 
-## ⚙️ crash-report
-When an error occurs in the plugin, the information necessary for resolving the error is collected and transmitted to the server of the plugin developer.
-The information collected is the plugin version, server version, OS, plugin list, plugin configuration file, and stacktrace.
+## spawnLimit
+Default: 3000<br>
+Built to avoid server load.<br>
+Specifies the maximum number of units the server will accept.
 
-## ⚙️ prefix
-📝 Request by [Remint32](https://github.com/Remint32) [#33](https://github.com/Kieaer/Essentials/issues/33)<br>
-![Prefix image](https://i.ibb.co/GT0jN5t/2020-05-09-121204.png)<br>
-Change this
+## vote
+Default: true
+Set whether to use the voting function provided by the plug-in.<br>
+If set to ``true`` , you can use kick, gameover, wave skip, random event, etc.<br>
+If set to ``false`` , the default voting functionality provided by the developer will be used.
 
-## ⚙️ database
-This's where the plugin configures the database to use.
+## fixedName
+Default: true<br>
+It is fixed to the name that the player used when he first entered the server.<br>
+After that, even when the player changes his name and enters, it will be changed to the name he used when he first entered.<br><br>
 
-### internalDB
-Using the plugin embedded database
+This feature is useful for find griefer by changing the nickname or identifying a specific user.
 
-### DBServer
-When the embedded database server is active, allows other servers to connect to this database.<br>
-Port is ``9090``
+## antiVPN
+Default: false<br>
+When a player connects to the IP used by the VPN service, the connection is automatically disconnected.
 
-### DBurl
-Sets the path of the database to be used by the plugin.<br>
-The syntax follows the JDBC API.
+## pvpPeace
+Default: false<br>
+When the world starts on a PvP server, the attack damage of units and buildings is set to 0% for a certain period of time.
 
-## 🌏 server-enable
-Activate the server to communicate with servers using this plugin.<br>
-The server can check rankings on the website, chat between servers, share ban lists, etc.
+## pvpPeaceTime
+Default: 300 (5 minute)<br>
+Sets the time to restore attack damage back to normal. The unit is 1 second.
 
-## 🌏 server-port
-An available port is required to activate the server.
+## rollbackTime
+Default: 10 (10 minute)<br>
+Saves the state to be used in /vote back at each set time.<br>
+If the time is too short, the griefing will not be fully recoverable, and if the time is too long, a significant amount of play data may be lost.<br>
+I'm recommand set to 10 minute in attack/survival mode.
 
-## 🌏 client-enable
-To connect to the plugin server, this value must be set to ``true``.<br>
-It can't be used together with ``server-enable``.
+## message
+Default: false<br>
+Set whether or not to output messages at regular intervals.<br>
+You can use this feature to periodically deliver news and information to players.<br>
 
-## 🌏 client-port
-Enter the server port.
+## messageTime
+Default: 10 (10 minute)<br>
+Set the time interval to output messages.<br>
+If the time is too short, the chat window may be spammed.
 
-## 🌏 client-host
-Set the plugin server address.<br>
-The default value is the plugin developer's server address.
+## countAllServers
+Default: false<br>
+This is a useful feature on lobby servers.<br>
+Adds the number of players shown using the ``/warp count`` command to display the current number of players.
 
-## 🌏 banshare
-Set this value to ``true`` to allow ban sharing on the server.
+## destroyCore
+Default: false<br>
+When the player team capture the enemy core, to prevent the core from being captured again because the surrounding buildings are not destroyed, all the surrounding buildings are destroyed when the core is captured.
 
-## 🌏 bantrust
-When the server is active, allow van sharing only for a specific IP.<br>
-wildcard cannot be used.
+## chatlimit
+Default: false<br>
+Restrict chatting in languages other than a specific language.
 
-## 🌏 query
-Set this value to ``true`` to allow ranking lookup or rest api functionality from the server to your web browser.
+## chatlanguage
+Default: ko,en (Korean and English. Plugin developer from South Korea.)<br>
+Set the languages to be allowed.<br>
+This plugin uses ISO 3166-1 alpha-2.<br>
+Check out the list of languages for country here.<br>
+[https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)
 
-## 🔨 antigrief
-Turning on this value activates anti-grief.
+## chatBlacklist
+Default: false<br>
+Disable certain words.
+You can set the languages to be banned in ``chat_blastlist.txt``
+Applied one per line.
 
-## 🔨 antivpn
-Block VPN users from trying to connect to the server.
+## chatBlacklistRegex
+Default: false<br>
+The contents written in ``chat_blacklist.txt`` are used as regular expressions, not simple word matching.
 
-## 🔨 antirush
-📝 Request by Sharlotte#0018
-Set the feature to protect a certain time when the game starts in PvP.
+## expDisplay
+Default: false<br>
+On every player's screen, display players account experience.
 
-## 🔨 antirushtime
-📝 Request by Sharlotte#0018
-Set the protection time.<br>
-format: HH:mm:ss (Hour:minute:second)<br>
-ex) ``antirushtime: 00:10:00`` -> 10 minute<br>
-ex) ``antirushtime: 01:00:30`` -> 1 hour 30 seconds
+# Discord
+## botToken
+Enter the Bot ID.<br>
+You can find it in the Discord Developer Center.
 
-## 🔨 alert-action
-📝 Request by [Remint32](https://github.com/Remint32) [#30](https://github.com/Kieaer/Essentials/issues/30)
-It displays all the actions that players do in the chat window.<br>
-This's the best way to fight the increasingly intelligent griefers.<br>
-The message tells you all about clicking a block and putting or removing an item directly from the building.
+## channelToken
+Enter the ID of the specific channel the bot will be used on.<br>
+You will need to enable developer mode in your Discord settings to see this.
 
-## 🔨 realname
-Fixed by the nickname that the player first accessed.<br>
-Change the nickname to completely stop grief again.
+# Ban
+## shareBanList
+Default: false<br>
+Share ban list between servers.
 
-## 🔨 strict-name
-Players with nicknames that are difficult to recognize when accessing the server will be kicked out.
+## shareBanListType
+Default: Server<br>
+Avaliable: Server, Client<br>
+Set whether to use the current server as the Ban main server or as a client.<br>
+Only communication priority is different, and both server and client will have the same ban list.
 
-## 🔨 scanresource
-📝 Request by Sharlotte#0018<br>
-It monitors core resources and notifies players in the chat window that are consuming certain resources very quickly.
+## shareBanListServer
+Default: mindustry.kr (my server)<br>
+Set up the main server to share the ban list.
 
-## 🧰 explimit
-Set building limits based on player level.
+# Security
+## votekick
+Default: false<br>
+Allows players to start voting by pressing the hammer icon in the player list.<br>
+This feature has the risk of voting being neutralized by trolling users, Modified clients, or griefers, and there have been cases of abuse by Modified clients.<br>
+**If you use this function, you agree that _any disputes between players and server security may be vulnerable_.**
 
-## 🧰 basexp
-This's the initial experience setting.
+## antiGrief
+Default: false<br>
+Execute various experimental anti-grief functions.<br>
+This includes prohibiting access between the same IP and detecting power supply cutoff, which may cause malfunction or instability.
 
-## 🧰 exponent
-This's a multiple of the experience required for the next level.<br>
-ex) ``exponent: 1.12`` -> ``basexp`` x ``1.12`` = ``next level-up require exp``
-
-## 🧰 levelupalarm
-📝 Request by Sharlotte#0018<br>
-Notifies the chat window when the player levels up.
-
-## 🧰 alarm-minimal-level
-📝 Request by Sharlotte#0018<br>
-Notifies the chat window when the player reaches a certain level.
-
-## 🧰 vote
-If set to ``true``, the plugin will use the voting function. If set to ``false``, the vanilla vote will be used.
-
-## 🧰 savetime
-✔️ This feature was taken from AutoRollback of 삼종.<br>
-Set automatic map save time.<br>
-ex) ``antirushtime: 00:10:00`` -> 10 minute<br>
-ex) ``antirushtime: 01:00:30`` -> 1 hour 30 seconds
-
-## 🧰 rollback
-✔️ This feature was taken from AutoRollback of 삼종.<br>
-Set whether to allow rollback.
-
-## 🧰 slotnumber
-✔️ This feature was taken from AutoRollback of 삼종.<br>
-Set the file slot to be temporarily saved when rollback is activated.
-
-## 🧰 border
-![Border](https://user-images.githubusercontent.com/44261958/73459676-9de17d00-43ba-11ea-95c6-2f5368bd049b.gif)<br>
-When players go out of the map, it causes the player to die instantly.
-
-## 🧰 spawnlimit
-📝 Request by [ZacBytes](https://github.com/ZacBytes) [#23](https://github.com/Kieaer/Essentials/issues/23)
-Set the maximum number of units that can be used at once in the ``/spawn`` command.
-
-## 🧰 eventport
-Set the port to be used by the event server.<br>
-Format: ``minimal port``-``maxinum port``<br>
-ex) ``8000-8050`` -> The port of the event server is set within the range of 8000 and 8050.<br>
-
-## 🧰 cupdatei
-!# [rainbow](https://i.ibb.co/D1XvkQq/rainbow.gif)
-Set the update time for the rainbow nickname.
-
-## 🧰 difficulty
-### auto-difficulty
-Map difficulty is automatically adjusted based on the number of players.
-
-### easy
-Set the number of player to change to the easy difficulty.
-
-### normal
-Set the number of player to change to the normal difficulty.
-
-### hard
-Set the number of player to change to the hard difficulty.
-
-### insane
-Set the number of player to change to the insane difficulty.
-
-## 🧰 translate
-![Translate](https://i.ibb.co/XXS4123/2020-05-09-133633.png)
-
-### translate
-Activate auto-translate feature.
-
-### translateid
-Set the papago translate ID
-
-### translatepw
-Set the papago translate PW
-
-## 🔐 loginenable
-Activate the authorize feature.
-
-## 🔐 loginmethod
-Set the login function method.<br>
-Avaliable methods: password, discord
-
-## 🔐 validconnect
-Block 2 or more users logging into 1 account.
-
-## 🔐 autologin
-If the information stored in the account and the player's information are the same, login automatically.
-
-## 🔐 discord
-### token
-When ``loginmethod`` is ``discord``, set bot token so that players can register account through discord.
-
-### link
-Your discord link will be added to the login prompt.
-Players need to know the link to register an account.
+## minimumName
+Default: false<br>
+Set the player's minimum nickname length to at least 4 characters.
