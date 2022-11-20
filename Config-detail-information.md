@@ -1,9 +1,9 @@
 The plugin already has a description, but you can check it in more detail here.<br>
 Plugin config file path: ``config/mods/Essentials/config.txt``
 
-⚙️
 
-# ⚙️ Plugin
+
+# Plugin
 ## update
 Default: true<br>
 Check for plugin updates every time you start the server.<br>
