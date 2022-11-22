@@ -162,3 +162,9 @@ This includes prohibiting access between the same IP and detecting power supply 
 ## minimumName
 Default: false<br>
 Set the player's minimum nickname length to at least 4 characters.
+
+## blockfooclient
+Default: true<br>
+Blocking foo's client.
+If this value is set to false, various cheats, unfair games, unintentional block place, and unexpected plugin errors cannot be prevented.<br>
+If you set this value to false, **you agree that the plugin creator will not have any problems with plugin errors and server operation**.
