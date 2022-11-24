@@ -123,6 +123,11 @@ The contents written in ``chat_blacklist.txt`` are used as regular expressions, 
 Default: false<br>
 On every player's screen, display players account experience.
 
+## blockIP
+Default: false<br>
+This feature is supported only in **Linux**, and requires the ``iptables`` command in the system to work.<br>
+This feature hides this server from the banned user's list of community servers.
+
 # Discord
 ## botToken
 Enter the Bot ID.<br>
