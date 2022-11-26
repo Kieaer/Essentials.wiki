@@ -52,6 +52,7 @@ It is the same admin, but you do not want to use some command, or you are a gene
 | mute      | mute            | Allows access to the /mute command.                                      | admin         |
 | pause     | pause           | Allows access to the /pause command.                                     | admin         |
 | players   | players         | Allows access to the /players command.                                   | user          |
+| ranking   | ranking         | Allows access to the /ranking command.                                   | user          |
 | reg       | reg             | Allows access to the /reg command.                                       | visitor       |
 | report    | report          | Allows access to the /report command.                                    | user          |
 | search    | search          | Allows access to the /search command.                                    | admin         |
