@@ -35,6 +35,7 @@ It is the same admin, but you do not want to use some command, or you are a gene
 | god       | god             | Allows access to the /god command.                                       | admin         |
 | help      | help            | Allows access to the /help command.                                      | visitor       |
 | hub       | hub             | Allows access to the /hub command.                                       |               |
+|           | hub.build       | Allows users to build on servers with hub mode enabled.                  |               |
 | info      | info            | Allows access to the /info command.                                      | user          |
 | info      | info.other      | Allows permission to view other players info using the /info command.    | admin         |
 | js        | js              | Allows access to the /js command.                                        |               |
