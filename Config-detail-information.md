@@ -33,6 +33,10 @@ If the player doesn't do anything for a certain amount of time, they are automat
 Default: 300 (5 minute)<br>
 Set how many seconds to kick. The unit is 1 second.
 
+## afkServer
+Default: empty<br>
+If this value is non-empty, players who haven't done anything for a certain amount of time will be moved to the server entered here instead of kicking.
+
 ## border
 Default: false<br>
 When out of the world, the unit is destroyed.<br>
