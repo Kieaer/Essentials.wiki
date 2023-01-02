@@ -30,6 +30,8 @@ It is the same admin, but you do not want to use some command, or you are a gene
 | color     | color           | Allows access to the /color command.                                     | admin         |
 | discord   | discord         | Allows access to the /discord command.                                   | user          |
 | effect    | effect          | Allows access to the /effect command.                                    | admin         |
+| exp       | exp             | Allows access to the /exp command.                                       | user          |
+|           | exp.admin       | Allows permission to edit experience points.                             | admin         |
 | fillitems | fillitems       | Allows access to the /fillitems command.                                 | admin         |
 | freeze    | freeze          | Allows access to the /freeze command.                                    | admin         |
 | gg        | gg              | Allows access to the /gg command.                                        | admin         |
