@@ -47,6 +47,7 @@ It is the same admin, but you do not want to use some command, or you are a gene
 | kill      | kill            | Allows access to the /kill command.                                      | admin         |
 | kill      | kill.other      | Allow permission to kill another player's unit.                          | admin         |
 | killall   | killall         | Allows access to the /killall command.                                   |               |
+| killunit  | killunit        | Allows access to the /killunit command.                                  |               |
 | lang      | lang            | Allows access to the /lang command.                                      | user          |
 | login     | login           | Allows access to the /login command.                                     | visitor       |
 | maps      | maps            | Allows access to the /maps command.                                      | user          |
