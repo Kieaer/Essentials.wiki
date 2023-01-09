@@ -132,6 +132,10 @@ Default: false<br>
 This feature is supported only in **Linux**, and requires the ``iptables`` command in the system to work.<br>
 This feature hides this server from the banned user's list of community servers.
 
+## waveskip
+Default: 1<br>
+In Survival mode, each wave starts as many times as the set number of waves.
+
 # Discord
 ## botToken
 Enter the Bot ID.<br>
