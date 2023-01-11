@@ -145,6 +145,14 @@ You can find it in the Discord Developer Center.
 Enter the ID of the specific channel the bot will be used on.<br>
 You will need to enable developer mode in your Discord settings to see this.
 
+## discordURL
+Enter your discord invite URL.<br>
+By entering your Discord URL here, you can use the ``/discord`` command to open the Discord URL from within the game.
+
+## banChannelToken
+Enter the ID of the specific channel the bot will be used on.<br>
+When a player is banned on the server, the information of the banned player is displayed through the set Discord channel.
+
 # Ban
 ## shareBanList
 Default: false<br>
