@@ -59,6 +59,7 @@ It is the same admin, but you do not want to use some command, or you are a gene
 | players   | players         | Allows access to the /players command.                                   | user          |
 | pm        | pm              | Allows access to the /pm command.                                        | user          |
 | pm        | pm.other        | Allows access to view other players' private messages                    | admin         |
+|           | pvp.spector     | Player will automatically enter spectator mode on PvP server.            | admin         |
 | ranking   | ranking         | Allows access to the /ranking command.                                   | user          |
 | reg       | reg             | Allows access to the /reg command.                                       | visitor       |
 | report    | report          | Allows access to the /report command.                                    | user          |
