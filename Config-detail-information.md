@@ -108,6 +108,9 @@ Restrict chatting in languages other than a specific language.
 
 ## chatlanguage
 Default: ko,en (Korean and English. Plugin developer from South Korea.)<br>
+Avaliable languages: en, ja, ko, ru, uk, zh<br>
+The plugin size has become too large to include all languages...<br><br>
+
 Set the languages to be allowed.<br>
 This plugin uses ISO 3166-1 alpha-2.<br>
 Check out the list of languages for country here.<br>
