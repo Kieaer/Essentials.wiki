@@ -139,6 +139,11 @@ This feature hides this server from the banned user's list of community servers.
 Default: 1<br>
 In Survival mode, each wave starts as many times as the set number of waves.
 
+## unbreakableCore
+Default: false<br>
+Useful for sandbox servers.<br>
+Keep set core health to 100% to avoid destroying the core.
+
 # Discord
 ## botToken
 Enter the Bot ID.<br>
