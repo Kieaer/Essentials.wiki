@@ -202,12 +202,6 @@ Blocking foo's client.
 If this value is set to false, various cheats, unfair games, unintentional block place, and unexpected plugin errors cannot be prevented.<br>
 If you set this value to false, **you agree that the plugin creator will not have any problems with plugin errors and server operation**.
 
-## allowSteamOnly
-Default: false<br>
-Only Steam platform users are allowed access.<br>
-This will prevent users from bypassing the UUID ban.<br>
-Mobile users are not affected.
-
 ## allowMobile
 Default: true<br>
 Allow mobile user access.<br>
