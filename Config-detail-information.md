@@ -1,7 +1,6 @@
 The plugin already has a description, but you can check it in more detail here.<br>
-Plugin config file path: ``config/mods/Essentials/config.txt``
-
-
+Plugin config file path: ``config/mods/Essentials/config.txt``<br>
+Search for the setting you are looking for using the ctrl+f keys.
 
 # Plugin
 ## update
