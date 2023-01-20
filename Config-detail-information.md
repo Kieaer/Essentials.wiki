@@ -144,6 +144,11 @@ Default: false<br>
 Useful for sandbox servers.<br>
 Keep set core health to 100% to avoid destroying the core.
 
+## moveEffects
+Default: true<br>
+Enables/disables effects that appear when players move.<br>
+Enabling this feature will have different effects for different player levels, but will affect CPU performance and network traffic.
+
 # Discord
 ## botToken
 Enter the Bot ID.<br>
