@@ -148,6 +148,10 @@ Default: true<br>
 Enables/disables effects that appear when players move.<br>
 Enabling this feature will have different effects for different player levels, but will affect CPU performance and network traffic.
 
+## pvpSpector
+Default: false<br>
+When using this feature, the losing team will automatically move to the Derelict team, and will remain in spectator mode until the next match.
+
 # Discord
 ## botToken
 Enter the Bot ID.<br>
