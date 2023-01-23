@@ -24,6 +24,12 @@ It is the same admin, but you do not want to use some command, or you are a gene
 |:----------|:----------------|:-------------------------------------------------------------------------|:--------------|
 | vote      | vote            | Allows access to the /vote command.                                      | user          |
 | vote      | vote.pass       | The user can immediately pass or reject the vote                         | admin         |
+| vote      | vote.kick       | Allows access to the /vote kick command.                                 | user          |
+| vote      | vote.kick       | Allows access to the /vote kick command.                                 | user          |
+| vote      | vote.kick       | Allows access to the /vote kick command.                                 | user          |
+| vote      | vote.kick       | Allows access to the /vote kick command.                                 | user          |
+| vote      | vote.kick       | Allows access to the /vote kick command.                                 | user          |
+| vote      | vote.kick       | Allows access to the /vote kick command.                                 | user          |
 |           | afk.admin       | Groups with this privilege will not be kicked even if they do nothing.   | admin         |
 | changepw  | changepw        | Allows access to the /changepw command.                                  | user          |
 | chars     | chars           | Allows access to the /chars command.                                     | admin         |
