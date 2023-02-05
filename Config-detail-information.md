@@ -210,3 +210,8 @@ If you set this value to false, **you agree that the plugin creator will not hav
 Default: true<br>
 Allow mobile user access.<br>
 Setting this value to false will prevent mobile players from entering the server.<br>
+
+## blockNewUser
+Default: false<br>
+Blocks new users from entering the server.<br>
+This feature is useful for malicious users to bypass bans using custom clients or VPNs.
