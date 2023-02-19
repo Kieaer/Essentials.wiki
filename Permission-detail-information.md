@@ -25,14 +25,16 @@ It is the same admin, but you do not want to use some command, or you are a gene
 | vote      | vote            | Allows access to the /vote command.                                      | user          |
 | vote      | vote.pass       | The user can immediately pass or reject the vote                         | admin         |
 | vote      | vote.kick       | Allows access to the /vote kick command.                                 | user          |
-| vote      | vote.map        | Allows access to the /vote map command.                                 | user          |
-| vote      | vote.gg         | Allows access to the /vote gg command.                                 | user          |
+| vote      | vote.map        | Allows access to the /vote map command.                                  | user          |
+| vote      | vote.gg         | Allows access to the /vote gg command.                                   | user          |
 | vote      | vote.skip       | Allows access to the /vote skip command.                                 | user          |
 | vote      | vote.back       | Allows access to the /vote back command.                                 | user          |
-| vote      | vote.random     | Allows access to the /vote random command.                                 | user          |
+| vote      | vote.random     | Allows access to the /vote random command.                               | user          |
+| broadcast | broadcast       | Allows access to the /broadcast command.                                 |               |
 |           | afk.admin       | Groups with this privilege will not be kicked even if they do nothing.   | admin         |
 | changepw  | changepw        | Allows access to the /changepw command.                                  | user          |
 | chars     | chars           | Allows access to the /chars command.                                     | admin         |
+|           | chat.admin      | Allow Chat is possible when all players are muted from chatting          | admin         |
 | color     | color           | Allows access to the /color command.                                     | admin         |
 | discord   | discord         | Allows access to the /discord command.                                   | user          |
 | effect    | effect          | Allows access to the /effect command.                                    | admin         |
