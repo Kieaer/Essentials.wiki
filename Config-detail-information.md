@@ -85,8 +85,8 @@ database: /home/cloud/mindustry/config/mods/Essentials/database
 # If you want to use default values
 database: default
 
-# Connect remote database (Servers using this plugin must be turned on.)
-database: 192.168.0.2
+# Connect remote database
+database: postgresql://127.0.0.1:5432/essentials
 ```
 
 ## ⚙️ banList
