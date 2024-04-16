@@ -31,7 +31,6 @@ In the permission_user.txt file, you can modify it as below.
 |           | afk.admin          | Groups with this privilege will not be kicked even if they do nothing.       | admin         |
 |           | all                | Allows access to the **ALL** commands.                                       | owner         |
 |           | chat.admin         | Allow Chat is possible when all players are muted from chatting              | admin         |
-|           | exp.admin          | Allows permission to edit experience points.                                 | admin         |
 |           | hub.build          | Allows users to build on servers with hub mode enabled.                      |               |
 |           | kick.admin         | The user will have the permission not to be kick with the ``/vote`` command. | admin         |
 |           | pvp.spector        | Player will automatically enter spectator mode on PvP server.                | admin         |
@@ -40,10 +39,10 @@ In the permission_user.txt file, you can modify it as below.
 | changepw  | changepw           | Allows access to the ``/changepw`` command.                                  | user          |
 | chars     | chars              | Allows access to the ``/chars`` command.                                     | admin         |
 | color     | color              | Allows access to the ``/color`` command.                                     | admin         |
-| discord   | discord            | Allows access to the ``/discord`` command.                                   | user          |
+| discord   | discord            | Allows access to the ``/discord`` command.                                   |               |
 | dps       | dps                | Allows access to the ``/dps`` command.                                       | admin         |
 | effect    | effect             | Allows access to the ``/effect`` command.                                    | user          |
-| exp       | exp                | Allows access to the ``/exp`` command.                                       | user          |
+| exp       | exp                | Allows access to the ``/exp`` command.                                       | admin         |
 | fillitems | fillitems          | Allows access to the ``/fillitems`` command.                                 | admin         |
 | freeze    | freeze             | Allows access to the ``/freeze`` command.                                    | admin         |
 | gg        | gg                 | Allows access to the ``/gg`` command.                                        | admin         |
